@@ -19,4 +19,3 @@ RUN echo 'from flask import Flask, jsonify, request' > app.py && \
 EXPOSE 10000
 
 CMD ["python", "app.py"]
-
